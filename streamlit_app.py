@@ -43,7 +43,7 @@ else:
 # Header
 # ----------------------------------
 
-st.title("🏭 SafePlant AI")
+st.title(" SafePlant AI")
 st.caption("AI Powered Industrial Safety Monitoring Dashboard")
 
 st.divider()
@@ -83,9 +83,9 @@ with left:
 
     if video.exists():
         st.video(str(video))
-        st.success("✅ Live detection is active.")
+        st.success("Live detection is active.")
     else:
-        st.spinner("🔄 Detector is running... Waiting for first processed frames.")
+        st.spinner(" Detector is running... Waiting for first processed frames.")
 
 # ----------------------------------
 # Alerts
@@ -132,7 +132,7 @@ col1, col2 = st.columns(2)
 
 with col1:
 
-    st.subheader("📈 Current Risk")
+    st.subheader("Current Risk")
 
     risk = pd.DataFrame({
         "Status":[
@@ -185,7 +185,7 @@ st.divider()
 # AI Recommendation
 # ----------------------------------
 
-st.subheader("🤖 AI Safety Recommendation")
+st.subheader("AI Safety Recommendation")
 
 if stats["status"] == "HIGH":
 
