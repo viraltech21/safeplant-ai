@@ -148,7 +148,7 @@ The trained YOLOv8 PPE detection model (`ppe.pt`) is hosted on Google Drive beca
 
 **Download the model here:**
 
-🔗 **Google Drive:** https://drive.google.com/drive/folders/1vsvZTFN5tN4cJCMbxd12edt4JVQjNBv6?usp=drive_link
+🔗 **Google Drive:** https://drive.google.com/file/d/1BA6rpFm0k914yKDKIJ6q-uzw3l5PKRgb/view?usp=sharing
 
 After downloading, place the model file in the following directory:
 
